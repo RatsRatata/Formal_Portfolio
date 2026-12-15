@@ -1,0 +1,23 @@
+/* css/variables.css */
+:root {
+  /* 4 Core Palette Colors */
+  --bg-navy: #0e1626; /* Primary page background */
+  --surface-dark: #303030; /* Navbar, cards, secondary buttons, Education pill */
+  --accent-blue: #1269cc; /* Primary CTA button, Focus pill, skill/contact icon circles */
+  --accent-cyan: #51eefc; /* Brand "R" logo box, social circles, highlight text */
+
+  /* Text & Borders */
+  --text-primary: #ffffff;
+  --text-secondary: #d0d7e2;
+  --text-dark: #0e1626; /* High-contrast text on #51eefc cyan badges */
+  --border-subtle: rgba(81, 238, 252, 0.25);
+
+  /* Layout & Spacing */
+  --container-max: 1100px;
+  --section-padding: 5.5rem 1.5rem;
+  --radius-card: 16px;
+  --radius-pill: 9999px;
+
+  /* Transitions */
+  --transition-fast: 0.2s ease;
+}
