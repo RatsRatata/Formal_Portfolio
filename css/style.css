@@ -103,6 +103,7 @@ header {
   box-shadow:
     0 8px 20px rgba(0, 0, 0, 0.45),
     0 0 12px rgba(0, 229, 255, 0.08);
+  color: var(--text-primary);
 }
 .utility-btn a:visited {
   color: var(--text-primary);
