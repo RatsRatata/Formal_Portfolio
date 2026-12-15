@@ -5,6 +5,10 @@
   margin: 0;
   padding: 0;
 }
+body {
+  overflow-y: auto;
+  overflow-x: hidden;
+}
 html {
   scroll-behavior: smooth;
 }
@@ -51,6 +55,7 @@ header {
   margin: 0;
   color: var(--text-primary);
   text-decoration: none;
+  transition: color 0.2s ease;
 }
 
 /* Home page start */
@@ -102,6 +107,9 @@ header {
     background-color 0.2s ease,
     transform 0.2s ease;
   display: inline-block;
+  box-shadow:
+    0 8px 20px rgba(0, 0, 0, 0.45),
+    0 0 12px rgba(0, 229, 255, 0.08);
 }
 .utility-btn a:visited {
   color: var(--text-primary);
@@ -157,6 +165,7 @@ header {
   font-family: "Oswald";
   font-weight: bold;
   color: var(--text-primary);
+  text-align: center;
 }
 .aboutme-info {
   max-width: 45%;
@@ -180,6 +189,9 @@ header {
   border-radius: 10px;
   color: var(--accent-cyan);
   font-weight: bold;
+  box-shadow:
+    0 8px 20px rgba(0, 0, 0, 0.45),
+    0 0 12px rgba(0, 229, 255, 0.08);
 }
 .add-content #focus {
   margin: 5% 8%;
@@ -187,6 +199,9 @@ header {
   padding: 10px 15px;
   border-radius: 10px;
   font-weight: bold;
+  box-shadow:
+    0 8px 20px rgba(0, 0, 0, 0.45),
+    0 0 12px rgba(0, 229, 255, 0.08);
 }
 
 /* Skills Section */
@@ -220,6 +235,9 @@ header {
   transition:
     background-color 0.2s ease,
     transform 0.2s ease;
+  box-shadow:
+    0 8px 20px rgba(0, 0, 0, 0.45),
+    0 0 12px rgba(0, 229, 255, 0.08);
 }
 .skill1 p,
 .skill2 p,
@@ -239,13 +257,116 @@ header {
 .skill4 svg {
   color: rgb(165, 112, 42);
 }
+
+/* Project Section here */
+.project-container {
+  display: flex;
+  margin: 0 8% 5% 8%;
+}
+.project-cards img {
+  max-width: 150px;
+  max-height: 150px;
+  min-width: 150px;
+  min-height: 150px;
+}
+.project-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  width: 100%;
+}
+.project1,
+.project2,
+.project3 {
+  display: flex;
+  background-color: var(--accent-blue);
+  padding: 10px 15px;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+  border-radius: 25px;
+  box-shadow:
+    0 8px 20px rgba(0, 0, 0, 0.45),
+    0 0 12px rgba(0, 229, 255, 0.08);
+}
+.project1 img,
+.project2 img,
+.project3 img {
+  border-radius: 25px;
+}
+.project2 img {
+  background-color: white;
+}
+.project-desc {
+  font-size: 0.95rem;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.7);
+  margin-top: 8px;
+  line-height: 1.4;
+}
+.project-btn,
+.project-btn:visited {
+  display: flex;
+  margin-top: auto;
+  align-self: flex-end;
+  text-decoration: none;
+  background-color: var(--surface-dark);
+  padding: 10px 15px;
+  border-radius: 15px;
+  color: var(--text-primary);
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+/* Contact me section */
+.contactme-container {
+  margin: 0 8% 5% 8%;
+  display: flex;
+  justify-content: center;
+}
+.contact-content {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+.contacts-email,
+.contacts-number,
+.contacts-github {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.contacts-email svg,
+.contacts-number svg,
+.contacts-github svg {
+  color: var(--text-primary);
+  font-size: 3em;
+}
+.contacts-email a,
+.contacts-number a,
+.contacts-github a {
+  display: inline-block;
+  font-size: 2rem;
+  color: var(--text-primary);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+footer {
+  background-color: var(--surface-dark);
+  width: 100%;
+  margin: 0;
+  padding: 16px 0;
+  text-align: center;
+  color: var(--text-primary);
+}
 /* Animations */
 .contactme-btn a:hover {
-  background-color: #1269ccc9;
+  background-color: #5097e9c9;
   transform: translateY(-3px);
 }
 .myworks-btn a:hover {
-  background-color: #303030bb;
+  background-color: #383838;
   transform: translateY(-3px);
 }
 .skill1:hover,
@@ -256,7 +377,28 @@ header {
   border-color: var(--accent-cyan);
   background-color: #383838;
 }
-
+.github-link,
+.linkedin-link,
+.fb-link {
+  transition: transform 0.2s ease;
+}
+.github-link:hover,
+.linkedin-link:hover,
+.fb-link:hover {
+  transform: translateY(-3px);
+}
+.project-btn:hover {
+  transform: translateY(-3px);
+  background-color: #383838;
+}
+.contacts-email a:hover,
+.contacts-number a:hover,
+.contacts-github a:hover {
+  color: var(--accent-cyan);
+}
+.buttons a:hover {
+  color: var(--accent-cyan);
+}
 /* Divider */
 .p3r-divider {
   position: relative;
@@ -283,4 +425,119 @@ header {
   height: 5px;
   background-color: var(--accent-cyan);
   transform: translate(-50%, -50%);
+}
+
+/* Other media support */
+/* Small Laptops (768px - 1024px) */
+@media (max-width: 1024px) {
+  .home-container img {
+    width: 260px;
+    height: 260px;
+  }
+
+  .additional-info {
+    transform: none;
+  }
+
+  .project-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Tablets (640px - 768px) */
+@media (max-width: 768px) {
+  .navbar ul {
+    gap: 14px;
+    font-size: 0.9rem;
+  }
+
+  .home-container {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+
+  .utility-btn {
+    width: 100%;
+    justify-content: center;
+    padding: 15px 0;
+  }
+
+  .contacts {
+    justify-content: center;
+  }
+
+  .aboutmecontainer {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .aboutme-info {
+    max-width: 100%;
+    margin-left: 0;
+  }
+
+  .skills {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Mobile (< 640px) */
+@media (max-width: 640px) {
+  .navbar {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .navbar .icon {
+    font-size: 1.5rem;
+    padding: 8px 18px;
+  }
+
+  .buttons {
+    width: 100%;
+    padding-bottom: 10px;
+  }
+
+  .navbar ul {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 0.8rem;
+  }
+
+  .home-container #title {
+    font-size: 2.2rem;
+  }
+
+  .home-container #subtitle {
+    font-size: 1.2rem;
+  }
+
+  .home-container img {
+    width: 210px;
+    height: 210px;
+  }
+
+  .utility-btn {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .project-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .contacts-email svg,
+  .contacts-number svg,
+  .contacts-github svg {
+    font-size: 1.8em;
+  }
+
+  .contacts-email a,
+  .contacts-number a,
+  .contacts-github a {
+    font-size: 1.05rem;
+    word-break: break-all;
+  }
 }
